@@ -31,20 +31,32 @@ Add `-U` to the yt-dlp command to update it to the latest before downloading.
 ## App
 
 ### App update channel
-`Stable`, or `Beta` to enroll in the beta program. Beta releases may contain bugs.
+- **Stable** (default), the official releases.
+- **Beta**, pre-releases that come before a stable release. They may contain bugs.
+- **Nightly**, a build of the latest changes in the repository. The least stable, only for testing new fixes and features early.
+
+Changing the channel checks for updates right away. The channel is only shown in builds that update themselves, store builds like F-Droid update through their store.
 
 ### Check for updates
 Announce new versions of the app when it is opened. The data is extracted from the official GitHub Repository. Updates are downloaded with a progress bar, and installed using the method you chose below.
 
 ### Changelog
-Shows the changes of every release.
+Opens the releases page on GitHub, with the changes of every release.
+
+## Background
+
+### Check for updates in the background
+Runs about once a day while online, even when the app is closed. Enabled by default.
+
+### Adjust background check types
+Choose what the background check looks for: `App update notification`, `Package update notifications` and yt-dlp updates. You can also set this up on the welcome screen when you first open the app.
 
 ## Packages
 
 Manage Python, FFmpeg, JS runtimes and aria2c without updating the app. See [Packages](/docs/guides/packages).
 
 ## APK installation method
-`System`, `Shizuku` or `External` (choose an installer app).
+Opens a picker with every way the app can install APKs: `System` (Android's built-in package installer), `Shizuku` (installs in the background, Shizuku has to be running), and the installer apps found on your device. See [Packages](/docs/guides/packages#apk-installation-method).
 
 ## Format
 

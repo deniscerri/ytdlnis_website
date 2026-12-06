@@ -17,6 +17,12 @@ Aktive si parazgjedhje, por nëse çaktivizohet nuk do të shfaqë konfigurimin 
 ## Shkarkimi i shpejtë
 Quhet `Don't fetch data` në aplikacion. Parandalon marrjen e të dhënave kur ngarkon një URL te karta e shkarkimit. Mund të provosh prapë t'i marrësh të dhënat te karta e shkarkimit.
 
+## Shfaq opsionin për të shkarkuar menjëherë në menynë e ndarjes
+Joaktive si parazgjedhje. Shton një hyrje të veçantë te paneli i ndarjes që shkarkon menjëherë me cilësimet e tua të preferuara, pa e shfaqur kartën e shkarkimit, ndërsa hyrja normale vazhdon ta shfaqë. E disponueshme vetëm kur `Show download card` është aktiv.
+
+## Shfaq terminalin në menynë e ndarjes
+Shton [Terminalin](/sq/docs/guides/terminal) si opsion te paneli i ndarjes.
+
 ## Parandalo shkarkimet e dyfishta {#prevent-duplicate-downloads}
 - Disabled (i çaktivizuar)
 - Download Archive (Me këtë aplikacioni ruan një skedar txt me të gjitha lidhjet e përpunuara dhe krahason me të kur përpiqesh ta shkarkosh sërish të njëjtën lidhje, duke të ndaluar. Përdor arkivin e shkarkimeve të vetë yt-dlp)

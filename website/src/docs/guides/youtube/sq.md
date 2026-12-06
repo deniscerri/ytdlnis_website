@@ -32,7 +32,7 @@ Mund të kalosh çdo argument tjetër të extractor-it të YouTube te `Other You
 
 Një PO (proof of origin) token është diçka që YouTube u kërkon klientëve për të provuar se janë aplikacion i vërtetë. Pa të, disa formate mund të mungojnë ose të kthejnë gabim.
 
-Ka dy mënyra për ta trajtuar:
+Ka tre mënyra për ta trajtuar, të gjitha te <nav to="advanced"> ➔ `Generate PO tokens`:
 
 ### PO tokens manuale
 
@@ -50,6 +50,14 @@ Aplikacioni mund të hostojë një gjenerues PO token për yt-dlp duke përdorur
 
 - **HTTP Server**: një server i vogël JavaScript ekzekutohet në portën `4416`. Aplikacioni e nis kur fillon radha e shkarkimeve ose kur ekzekutohet një burim i vëzhguar, dhe qëndron aktiv derisa ta mbyllësh nga njoftimi i tij. Më i miri nëse shkarkon shumë.
 - **Generation script**: një proces i ri niset në çdo thirrje të yt-dlp. Më i thjeshtë, por më i ngadaltë dhe nuk rekomandohet për shumë shkarkime njëkohësisht.
+
+### Ofruesi automatik (NewPipe WebView)
+
+Gjeneron token-a automatikisht sa herë që yt-dlp ka nevojë, duke përdorur të njëjtin gjenerues me WebView si NewPipe. Nuk kërkon paketë JS runtime as server, mjafton të aktivizosh `NewPipe WebView POT Provider`.
+
+## Titujt nga DeArrow
+
+Aktivizo `DeArrow titles` te <nav to="processing"> për të zëvendësuar titujt clickbait me tituj të konfirmuar nga komuniteti i [DeArrow](https://dearrow.ajay.app), si në aplikacion ashtu edhe në skedarin e shkarkuar.
 
 ## Cookies në YouTube
 

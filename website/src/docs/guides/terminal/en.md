@@ -107,7 +107,7 @@ In the top bar you can wrap the long lines of the output and copy everything sho
 
 ## Terminal in Share Menu
 
-In General Settings enable `Show terminal in share menu` to have the terminal as an option in the share menu when sharing an url. A new session opens with `yt-dlp "<the link>"` already written in it, ready for you to add options and press enter.
+In <nav to="downloads"> enable `Show terminal in share menu` to have the terminal as an option in the share menu when sharing an url. A new session opens with `yt-dlp "<the link>"` already written in it, ready for you to add options and press enter.
 
 ## Terminal vs. Command download
 

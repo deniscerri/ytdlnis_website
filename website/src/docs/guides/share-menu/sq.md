@@ -28,11 +28,11 @@ Nëse nuk do të konfigurosh asgjë, mund ta anashkalosh kartën:
 
 - Çaktivizo `Show download card` te <nav to="downloads"> për ta nisur shkarkimin sapo të ndash lidhjen, me cilësimet e tua të preferuara.
 - Aktivizo `Don't fetch data` (shkarkim i shpejtë) në të njëjtin seksion për të anashkaluar edhe marrjen e informacionit të videos. Shkarkimi nis menjëherë.
-- Aktivizo `Show option to download immediately in the share menu` te <nav to="general"> për të pasur një hyrje të veçantë në panelin e ndarjes që shkarkon menjëherë, duke mbajtur kartën normale për rastet e zakonshme.
+- Aktivizo `Show option to download immediately in the share menu` në të njëjtin seksion për të pasur një hyrje të veçantë në panelin e ndarjes që shkarkon menjëherë, duke mbajtur kartën normale për rastet e zakonshme.
 
 ## Terminali në menynë e ndarjes
 
-Aktivizo `Show terminal in share menu` te <nav to="general"> për ta pasur [Terminalin](/sq/docs/guides/terminal) si një opsion tjetër ndarjeje. Lidhja do të jetë e shkruar tashmë në të.
+Aktivizo `Show terminal in share menu` te <nav to="downloads"> për ta pasur [Terminalin](/sq/docs/guides/terminal) si një opsion tjetër ndarjeje. Lidhja do të jetë e shkruar tashmë në të.
 
 ## Hapja direkte e lidhjeve
 

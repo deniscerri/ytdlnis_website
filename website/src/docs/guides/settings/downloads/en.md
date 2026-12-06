@@ -17,6 +17,12 @@ Enabled by default, but if disabled it wont show the download configuration and 
 ## Quick Download
 Called `Don't fetch data` in the app. Prevent data fetching when loading an url in the download card. U can still try to data fetch in the download card
 
+## Show option to download immediately in the share menu
+Off by default. Adds a separate entry in the share sheet that downloads right away with your preferred settings, skipping the download card, while the normal entry keeps showing it. Only available while `Show download card` is on.
+
+## Show terminal in share menu
+Adds the [Terminal](/docs/guides/terminal) as an option in the share sheet.
+
 ## Prevent Duplicate Downloads
 - Disabled
 - Download Archive (With this the app stores a txt file of all links that were processed and compares against it when you try to download the same link again and stops you. It uses yt-dlp's own download archive)

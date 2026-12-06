@@ -31,20 +31,32 @@ Shton `-U` te komanda e yt-dlp për ta përditësuar në versionin më të fundi
 ## Aplikacioni
 
 ### Kanali i përditësimit të aplikacionit
-`Stable`, ose `Beta` për t'u regjistruar në programin beta. Versionet beta mund të kenë defekte.
+- **Stable** (parazgjedhje), versionet zyrtare.
+- **Beta**, versione paraprake që vijnë para një versioni stable. Mund të kenë defekte.
+- **Nightly**, një build me ndryshimet më të fundit në repository. Më pak i qëndrueshmi, vetëm për të provuar herët rregullimet dhe veçoritë e reja.
+
+Ndryshimi i kanalit kontrollon menjëherë për përditësime. Kanali shfaqet vetëm te build-et që përditësohen vetë, build-et e dyqaneve si F-Droid përditësohen nga dyqani i tyre.
 
 ### Kontrollo për përditësime
 Njofton për versione të reja të aplikacionit kur ai hapet. Të dhënat merren nga repository-ja zyrtare në GitHub. Përditësimet shkarkohen me një shirit progresi dhe instalohen me metodën që zgjodhe më poshtë.
 
 ### Ndryshimet
-Tregon ndryshimet e çdo versioni.
+Hap faqen e versioneve në GitHub, me ndryshimet e çdo versioni.
+
+## Në sfond
+
+### Kontrollo për përditësime në sfond
+Ekzekutohet rreth një herë në ditë kur je online, edhe kur aplikacioni është i mbyllur. Aktiv si parazgjedhje.
+
+### Konfiguro kontrollet në sfond
+Zgjidh çfarë kërkon kontrolli në sfond: njoftimin për përditësim të aplikacionit, njoftimet për përditësime të paketave dhe përditësimet e yt-dlp. Këtë mund ta vendosësh edhe te ekrani i mirëseardhjes kur e hap aplikacionin për herë të parë.
 
 ## Paketat
 
 Menaxho Python, FFmpeg, JS runtimes dhe aria2c pa e përditësuar aplikacionin. Shih [Paketat](/sq/docs/guides/packages).
 
 ## Metoda e instalimit të APK
-`System`, `Shizuku` ose `External` (zgjidh një aplikacion instalues).
+Hap një zgjedhës me të gjitha mënyrat si aplikacioni mund të instalojë APK: `System` (instaluesi i integruar i Android), `Shizuku` (instalon në sfond, Shizuku duhet të jetë aktiv), dhe aplikacionet instaluese që gjenden në pajisjen tënde. Shih [Paketat](/sq/docs/guides/packages#apk-installation-method).
 
 ## Formati
 

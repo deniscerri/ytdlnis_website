@@ -38,7 +38,7 @@ Kjo mund të çaktivizohet me `Check clipboard in the home screen` te cilësimet
 
 - **Prek** butonin audio ose video për të hapur [Kartën e shkarkimit](/sq/docs/guides/download-card) në atë skedë. Nëse karta e shkarkimit është çaktivizuar te cilësimet, shkarkimi nis menjëherë.
 - **Mbaj shtypur** butonin audio ose video për ta hapur kartën e shkarkimit edhe nëse e ke çaktivizuar.
-- **Prek kartën** për të parë detajet e artikullit, si formatet që ka.
+- **Prek kartën** për të parë detajet e artikullit, si formatet që ka. Prej aty mund ta hapësh videon edhe në një luajtës të jashtëm.
 - **Mbaj shtypur një kartë** për të nisur zgjedhjen e shumë artikujve.
 
 ### Zgjedhja e shumë artikujve

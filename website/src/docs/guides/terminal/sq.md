@@ -107,7 +107,7 @@ Te shiriti sipër mund t'i mbështjellësh rreshtat e gjatë të daljes dhe të 
 
 ## Terminali në menynë e ndarjes
 
-Te cilësimet e përgjithshme aktivizo `Show terminal in share menu` për ta pasur terminalin si opsion te menyja e ndarjes kur ndan një URL. Hapet një seancë e re me `yt-dlp "<lidhja>"` të shkruar tashmë, gati që të shtosh opsione dhe të shtypësh enter.
+Te <nav to="downloads"> aktivizo `Show terminal in share menu` për ta pasur terminalin si opsion te menyja e ndarjes kur ndan një URL. Hapet një seancë e re me `yt-dlp "<lidhja>"` të shkruar tashmë, gati që të shtosh opsione dhe të shtypësh enter.
 
 ## Terminali kundrejt shkarkimit me komandë
 

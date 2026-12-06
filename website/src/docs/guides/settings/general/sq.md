@@ -80,12 +80,6 @@ Zgjidh ku rrëshqitja e një artikulli bën diçka (Downloads, In queue, Cancell
 ### Gjestet e rrëshqitjes te karta e shkarkimit
 Rrëshqit horizontalisht te karta e shkarkimit për të kaluar mes audios, videos dhe komandës.
 
-### Shfaq terminalin në menynë e ndarjes
-Shton [Terminalin](/sq/docs/guides/terminal) si opsion te paneli i ndarjes.
-
-### Shfaq opsionin për të shkarkuar menjëherë në menynë e ndarjes
-Shton një opsion te paneli i ndarjes që e nis shkarkimin menjëherë pa e shfaqur kartën.
-
 ### Shfaq numrat në ekranin e radhës së shkarkimeve
 Tregon numrin e artikujve në çdo skedë të [Radhës së shkarkimeve](/sq/docs/guides/download-queue).
 

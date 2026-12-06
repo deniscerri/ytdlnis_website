@@ -38,6 +38,10 @@ When enabled, the current download wont be added to your download history
 
 This button is not shown by default, but if your download item lacks info you are able to use this to fetch data for this item. Cases when a download lacks data is when you have enabled Quick Download, and you are navigated immediately to the download card and skipped the data fetching process.
 
+### Download Path
+
+The folder the file is saved in. The icon at the end of the field lists your recently used folders, so you can switch between them quickly.
+
 ### Customizing the card
 
 You can hide parts of the card you never use (Schedule, Title, Author, Container, Adjust audio, Adjust video, Adjust templates, URL) with `Modify download card` in <nav to="general">. In the same section, you can turn on swipe gestures in the card to switch between the three tabs.
@@ -73,6 +77,14 @@ This crops the thumbnail in a square shape just like a normal music cover instea
 `Split By Chapters`
 
 This chops up your audio file into multiple files if the content you are downloading has chapters set up. This is useful if you are trying to download one of those compilation videos, or an album video but you want each song separately.
+
+`Metadata`
+
+[Learn more about Metadata](#metadata)
+
+`Lyrics`
+
+[Learn more about Lyrics](#lyrics)
 
 `SponsorBlock`
 
@@ -143,6 +155,10 @@ You are able to:
 `Recode Video`
 
 Re-encode the video into another format if necessary. This can be used when you are trying to change the container. Enable `Compatible Video` in the processing settings if the result needs to play on other apps and devices that are picky about codecs.
+
+`Metadata`
+
+[Learn more about Metadata](#metadata)
 
 `Live Stream`
 
@@ -215,6 +231,28 @@ According to yt-dlp this feature is experimental and could not work properly in 
 :::
 
 If the item was added without data (for example with Quick Download) the app will tell you to update the item first, since it needs to know the duration of the video in order to cut it.
+
+# Metadata
+
+`Metadata` in the Adjust section opens a sheet where you edit the tags written in the file. Audio has album, album artist, track, disc, year and composer, video has show, season, episode, date, network and keywords, and both have genre, language, copyright, comment, URL, description and synopsis. Title and author stay in the main layout of the card.
+
+- `Autofill` fills the empty fields from the data of the item.
+- The icon at the end of a field turns that tag off, so it won't be written in the file at all.
+- Fields you leave empty keep the value yt-dlp would write anyway.
+
+It is also available in the multiple download card to set the same tags for many items at once.
+
+::: tip Note
+If `Embed metadata` is disabled in <nav to="processing">, only the title and author are used.
+:::
+
+# Lyrics
+
+`Lyrics` in the audio tab opens the lyrics sheet. The app searches your preferred provider and shows what it found, with a player so you can listen to the audio and check that the lyrics are in sync. Use the offset buttons (`±0.1s`, `±0.5s`) to shift the timing if they are early or late.
+
+Tap the search button to look for other lyrics. Every provider (lrc.red, YouTube Music, KuGou, LRCLIB, Musixmatch, NetEase) has its own tab, and each result shows if it is plain, line-by-line or word-by-word synced. Tap a result to use it for this download.
+
+At the bottom choose whether to `Embed lyrics` in the file and / or save them as a `.lrc` file next to it. The defaults, provider and level are set in [processing settings](/docs/guides/settings/processing#audio).
 
 # Cropping
 

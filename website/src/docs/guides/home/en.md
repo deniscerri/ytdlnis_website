@@ -38,7 +38,7 @@ Each result has a thumbnail, title, author and duration, and two buttons to down
 
 - **Tap** the audio or video button to open the [Download Card](/docs/guides/download-card) on that tab. If the download card is disabled in the settings, it starts downloading right away.
 - **Press and hold** the audio or video button to open the download card even if you have disabled it.
-- **Tap the card** to see the details of the item, such as the formats it has.
+- **Tap the card** to see the details of the item, such as the formats it has. From there you can also open the video in an external player.
 - **Press and hold a card** to start selecting multiple items.
 
 ### Selecting multiple items

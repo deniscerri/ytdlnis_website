@@ -80,12 +80,6 @@ Choose where swiping an item does something (Downloads, In queue, Cancelled, Sch
 ### Swipe gestures in download card
 Swipe horizontally in the download card to switch between audio, video and command.
 
-### Show terminal in share menu
-Adds the [Terminal](/docs/guides/terminal) as an option in the share sheet.
-
-### Show option to download immediately in the share menu
-Adds an option in the share sheet that starts the download immediately without showing the card.
-
 ### Show counts in the download queue screen
 Shows the number of items in each tab of the [Download Queue](/docs/guides/download-queue).
 

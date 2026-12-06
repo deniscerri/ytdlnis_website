@@ -28,11 +28,11 @@ If you don't want to configure anything, you can skip the card:
 
 - Disable `Show download card` in <nav to="downloads"> to start the download as soon as you share the link, using your preferred settings.
 - Enable `Don't fetch data` (quick download) in the same section to also skip fetching the video information. The download begins instantly.
-- Enable `Show option to download immediately in the share menu` in <nav to="general"> to get a separate entry in the share sheet that downloads right away, while keeping the normal card for the usual one.
+- Enable `Show option to download immediately in the share menu` in the same section to get a separate entry in the share sheet that downloads right away, while keeping the normal card for the usual one.
 
 ## Terminal in the share menu
 
-Enable `Show terminal in share menu` in <nav to="general"> to get the [Terminal](/docs/guides/terminal) as another share option. The link will already be written in it.
+Enable `Show terminal in share menu` in <nav to="downloads"> to get the [Terminal](/docs/guides/terminal) as another share option. The link will already be written in it.
 
 ## Opening links directly
 

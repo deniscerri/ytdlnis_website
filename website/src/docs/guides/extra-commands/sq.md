@@ -25,6 +25,11 @@ Mund ta çaktivizosh përdorimin e komandave shtesë në çdo kohë me `Add extr
 | Mos vazhdo pas një artikulli të dështuar në një listë luajtjeje | `--abort-on-error` |
 | Shkruaj përshkrimin dhe info json | `--write-description --write-info-json` |
 | Përdor një argument specifik të extractor-it | `--extractor-args "youtube:player_client=web"` |
+| Ekzekuto një komandë mbi skedarin e përfunduar | `--exec "ffprobe {}"` |
+
+## Ekzekutimi i komandave me --exec
+
+`--exec` funksionon te komandat shtesë dhe te [shabllonet e komandave](/sq/docs/guides/command-templates). Mjetet e përfshira (`ffmpeg`, `ffprobe`, `python`, JS runtimes dhe të tjerat) mund të thirren me emrin e tyre, njësoj si te [Terminali](/sq/docs/guides/terminal).
 
 ::: tip Shënim
 Komandat shtesë shtohen në fund, ndaj mund t'i mbishkruajnë opsionet e vendosura nga ndërfaqja. Ki kujdes me opsionet që ndryshojnë vendndodhjen e daljes ose formatin, pasi mund të bien ndesh me atë që pret aplikacioni.

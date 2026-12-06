@@ -15,6 +15,9 @@ Këto cilësime janë parazgjedhjet për atë që i zbatohet medias. Secili prej
 ### Përdor SponsorBlock
 Heq pjesët e padëshiruara nga videot. Zgjidh kategoritë te `SponsorBlock` dhe një server të personalizuar me `SponsorBlock API URL`. Shih [SponsorBlock](/sq/docs/guides/sponsorblock).
 
+### Titujt nga DeArrow
+Zëvendëson titujt clickbait të YouTube me tituj të konfirmuar nga komuniteti i [DeArrow](https://dearrow.ajay.app). Si titulli që shfaqet në aplikacion ashtu edhe ai që shkruhet në skedar e përdorin këtë.
+
 ### Aktivizo mtime
 Vendos kohën e ndryshimit të fundit të skedarit sipas header-it HTTP `Last-Modified` të faqes, në vend të kohës kur përfundoi shkarkimi.
 
@@ -28,7 +31,10 @@ Për shkarkimet audio / video. Shton komanda shtesë bashkë me konfigurimin e n
 Proces më i ngadaltë, por prerje më të sakta.
 
 ### Ngulit metadatat
-Analizon dhe ngulit metadatat (titullin, autorin e më shumë) në skedar.
+Analizon dhe ngulit metadatat (titullin, autorin e më shumë) në skedar. Kur është çaktivizuar, shkruhen vetëm titulli dhe autori. Çdo tag të një shkarkimi të vetëm mund ta ndryshosh nga `Metadata` te [Karta e shkarkimit](/sq/docs/guides/download-card#metadata).
+
+### Ruaj të gjithë artistët tek Artisti i Albumit
+Përdor të gjithë artistët për tagun Album Artist në vend të të parit.
 
 ## Audio
 
@@ -40,6 +46,18 @@ Përdor miniaturën si kopertinë.
 
 ### Qeth miniaturën
 E qeth miniaturën në formë katrore për shkarkimet audio.
+
+### Ngjit tekstin e këngës
+Merr tekstin e këngës dhe e ngulit te shkarkimet audio.
+
+### Ruaj skedarin .lrc
+Ruan tekstet e sinkronizuara si skedar `.lrc` pranë skedarit audio.
+
+### Ofruesi i preferuar i teksteve
+Ku kërkohen fillimisht tekstet: `lrc.red` (parazgjedhje), `YouTube Music`, `KuGou`, `LRCLIB`, `Musixmatch` ose `NetEase`. Shih [Tekstet e këngëve](/sq/docs/guides/download-card#lyrics).
+
+### Niveli i preferuar i teksteve
+Tekste `Plain` (të thjeshta), `Line by line` (rresht pas rreshti, parazgjedhje) ose `Word by word` (fjalë pas fjale). Nëse ofruesi nuk e ka nivelin që zgjodhe, përdoret më i afërti që ka.
 
 ### Përdor emrin e listës së luajtjes si metadatë albumi
 Nëse metadata e albumit mungon, përdor në vend të saj emrin e listës së luajtjes.

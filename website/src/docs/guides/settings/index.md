@@ -12,11 +12,11 @@ Every settings screen has a `Reset` option at the bottom that resets only the pr
 
 | Section | What's in it |
 | --- | --- |
-| [General](/docs/guides/settings/general) | Language, theme, accents, home screen, navigation bar, YouTube data fetching, search, swipe gestures, share menu. |
+| [General](/docs/guides/settings/general) | Language, theme, accents, home screen, navigation bar, YouTube data fetching, search, swipe gestures. |
 | [Folders](/docs/guides/settings/folders) | Where files are saved, cache, filename templates, subfolders, temporary files. |
-| [Downloads](/docs/guides/settings/downloads) | How downloads run: duplicates, network, speed, concurrency, retries, scheduling. |
-| [Processing](/docs/guides/settings/processing) | What the app does to the media: audio, video, subtitles, thumbnails, SponsorBlock, metadata, formats. |
-| [Updating](/docs/guides/settings/updating) | yt-dlp, the app, packages, format ordering. |
+| [Downloads](/docs/guides/settings/downloads) | How downloads run: share menu options, duplicates, network, speed, concurrency, retries, scheduling. |
+| [Processing](/docs/guides/settings/processing) | What the app does to the media: audio, video, subtitles, thumbnails, SponsorBlock, DeArrow, metadata, lyrics, formats. |
+| [Updating](/docs/guides/settings/updating) | yt-dlp, the app, background update checks, packages, APK installer, format ordering. |
 | [Advanced](/docs/guides/settings/advanced/) | YouTube player clients and PO tokens, format sorting, extra commands for data fetching, and other low level options. |
 
 At the bottom of the main settings screen you also find:

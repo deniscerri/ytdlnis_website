@@ -25,6 +25,11 @@ You can turn off the use of extra commands at any time with `Add extra commands`
 | Don't continue after a failed item in a playlist | `--abort-on-error` |
 | Write the description and info json | `--write-description --write-info-json` |
 | Use a specific extractor argument | `--extractor-args "youtube:player_client=web"` |
+| Run a command on the finished file | `--exec "ffprobe {}"` |
+
+## Running commands with --exec
+
+`--exec` works in extra commands and [command templates](/docs/guides/command-templates). The bundled tools (`ffmpeg`, `ffprobe`, `python`, the JS runtimes and the others) can be called by their name, the same way as in the [Terminal](/docs/guides/terminal).
 
 ::: tip Note
 Extra commands are appended at the end, so they can override the options set by the interface. Be careful with options that change the output path or the format, as they can conflict with what the app expects.

@@ -38,6 +38,10 @@ Kur aktivizohet, shkarkimi aktual nuk do të shtohet në historikun e shkarkimev
 
 Ky buton nuk shfaqet si parazgjedhje, por nëse artikullit të shkarkimit i mungon informacioni, mund ta përdorësh për të marrë të dhënat e tij. Një shkarkimi i mungojnë të dhënat kur ke aktivizuar Shkarkimin e shpejtë dhe të çon menjëherë te karta e shkarkimit duke anashkaluar procesin e marrjes së të dhënave.
 
+### Vendndodhja e shkarkimit
+
+Dosja ku ruhet skedari. Ikona në fund të fushës liston dosjet e përdorura së fundmi, që të kalosh shpejt mes tyre.
+
 ### Personalizimi i kartës
 
 Mund të fshehësh pjesët e kartës që nuk i përdor kurrë (Schedule, Title, Author, Container, Adjust audio, Adjust video, Adjust templates, URL) me `Modify download card` te <nav to="general">. Në të njëjtin seksion mund të aktivizosh gjestet e rrëshqitjes në kartë për të kaluar mes tre skedave.
@@ -73,6 +77,14 @@ E pret miniaturën në formë katrore si një kopertinë e zakonshme muzike, në
 `Split By Chapters`
 
 E ndan skedarin audio në disa skedarë nëse përmbajtja që po shkarkon ka kapituj. Është e dobishme nëse po shkarkon një video përmbledhëse ose një video albumi, por do çdo këngë veçmas.
+
+`Metadata`
+
+[Mëso më shumë për Metadatat](#metadata)
+
+`Lyrics`
+
+[Mëso më shumë për Tekstet e këngëve](#lyrics)
 
 `SponsorBlock`
 
@@ -143,6 +155,10 @@ Mund të:
 `Recode Video`
 
 E rikodon videon në një format tjetër nëse është e nevojshme. Mund të përdoret kur po përpiqesh të ndryshosh kontejnerin. Aktivizo `Compatible Video` te cilësimet e përpunimit nëse rezultati duhet të luhet në aplikacione dhe pajisje të tjera që janë kërkuese me kodekët.
+
+`Metadata`
+
+[Mëso më shumë për Metadatat](#metadata)
 
 `Live Stream`
 
@@ -215,6 +231,28 @@ Sipas yt-dlp, kjo veçori është eksperimentale dhe në disa raste mund të mos
 :::
 
 Nëse artikulli u shtua pa të dhëna (për shembull me Shkarkimin e shpejtë), aplikacioni do të të thotë ta përditësosh artikullin fillimisht, pasi duhet të dijë kohëzgjatjen e videos për ta prerë.
+
+# Metadatat {#metadata}
+
+`Metadata` te seksioni Adjust hap një panel ku ndryshon tag-et që shkruhen në skedar. Audioja ka albumin, artistin e albumit, këngën, diskun, vitin dhe kompozitorin, videoja ka serialin, sezonin, episodin, datën, rrjetin dhe fjalët kyçe, dhe të dyja kanë zhanrin, gjuhën, të drejtat e autorit, komentin, URL-në, përshkrimin dhe sinopsisin. Titulli dhe autori mbeten te pamja kryesore e kartës.
+
+- `Autofill` plotëson fushat bosh me të dhënat e artikullit.
+- Ikona në fund të një fushe e çaktivizon atë tag, që të mos shkruhet fare në skedar.
+- Fushat që i lë bosh mbajnë vlerën që yt-dlp do të shkruante gjithsesi.
+
+Është e disponueshme edhe te karta e shkarkimit të shumëfishtë, për të vendosur të njëjtat tag-e për shumë artikuj njëherësh.
+
+::: tip Shënim
+Nëse `Embed metadata` është çaktivizuar te <nav to="processing">, përdoren vetëm titulli dhe autori.
+:::
+
+# Tekstet e këngëve {#lyrics}
+
+`Lyrics` te skeda audio hap panelin e teksteve. Aplikacioni kërkon te ofruesi yt i preferuar dhe tregon çfarë gjeti, me një luajtës që të dëgjosh audion dhe të kontrollosh nëse teksti është i sinkronizuar. Përdor butonat e zhvendosjes (`±0.1s`, `±0.5s`) për ta rregulluar kohën nëse teksti del herët ose vonë.
+
+Prek butonin e kërkimit për të gjetur tekste të tjera. Çdo ofrues (lrc.red, YouTube Music, KuGou, LRCLIB, Musixmatch, NetEase) ka skedën e vet, dhe çdo rezultat tregon nëse është i thjeshtë, i sinkronizuar rresht pas rreshti apo fjalë pas fjale. Prek një rezultat për ta përdorur për këtë shkarkim.
+
+Në fund zgjidh nëse do ta ngulitësh tekstin në skedar (`Embed lyrics`) dhe / ose ta ruash si skedar `.lrc` pranë tij. Parazgjedhjet, ofruesi dhe niveli vendosen te [cilësimet e përpunimit](/sq/docs/guides/settings/processing#audio).
 
 # Qethja e kuadrit {#cropping}
 

@@ -32,7 +32,7 @@ You can pass any other YouTube extractor arguments in `Other YouTube extractor a
 
 A PO (proof of origin) token is something YouTube asks from clients to prove they are a real app. Without it some formats may be missing or return an error.
 
-There are two ways to deal with it:
+There are three ways to deal with it, all in <nav to="advanced"> ➔ `Generate PO tokens`:
 
 ### Manual PO tokens
 
@@ -50,6 +50,14 @@ The app can host a PO token generator for yt-dlp using the [bgutil provider](htt
 
 - **HTTP Server**: a small JavaScript server runs on port `4416`. The app starts it when the download queue begins or an observe source runs, and it stays on until you shut it down from its notification. Best if you download a lot.
 - **Generation script**: a new process is started on every yt-dlp call. Simpler, but slower and not recommended for many concurrent downloads.
+
+### Automatic provider (NewPipe WebView)
+
+Generates tokens automatically whenever yt-dlp needs one, using the same WebView based generator as NewPipe. It doesn't need a JS runtime package or a server, just enable `NewPipe WebView POT Provider`.
+
+## DeArrow titles
+
+Enable `DeArrow titles` in <nav to="processing"> to replace clickbait titles with community-confirmed titles from [DeArrow](https://dearrow.ajay.app), both in the app and in the downloaded file.
 
 ## Cookies on YouTube
 

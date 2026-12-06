@@ -25,7 +25,7 @@ Each package shows if it is `Bundled`, `Installed` or `Not installed`, and which
 
 ## Installing a package
 
-Open a package to see the published releases and their changes. Pick a version and tap to install it. The package is downloaded and installed by the app. It replaces the bundled one while it is installed, and you can remove it to go back to the bundled version.
+Open a package to see the published releases and their changes. Pick a version and tap to install it. The package is downloaded and installed by the app. By default the app uses whichever is newer, the bundled or the downloaded version, so an app update with a newer bundled package is never held back by an older download. If you want to use the downloaded one anyway (for example an older FFmpeg), enable `Use downloaded version` in the package's details. You can remove the downloaded package to go back to the bundled version.
 
 If you already have the package zip on your device, you can import it from there.
 
@@ -39,4 +39,4 @@ The packages are published in the [ytdlnis-packages](https://github.com/deniscer
 
 ## APK installation method
 
-Some packages, as well as the app itself, are delivered as APK files. How they are installed is set with `APK Installation method` in <nav to="update">: `System` (the normal Android installer), `Shizuku`, or an `External` installer app you choose. If the system install fails, choose another method.
+Some packages, as well as the app itself, are delivered as APK files. How they are installed is set with `APK Installation method` in <nav to="update">. The picker lists `System` (Android's built-in package installer), `Shizuku` (installs in the background, start Shizuku first) and every installer app found on your device. If an install fails, the app tells you why (different signature, a newer version already installed, unsupported CPU, not enough storage) so you can fix it or pick another method.

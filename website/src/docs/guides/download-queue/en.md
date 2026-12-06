@@ -17,7 +17,9 @@ Each item shows its progress, speed, and the output of yt-dlp. How many items ru
 
 ## In Queue
 
-All items waiting in queue will be here. You are able to reorder items by dragging and dropping. Also you can multi select items and put them to the top of the queue or at the bottom. You can remove items from the queue.
+All items waiting in queue are in the sheet below the running downloads. You are able to reorder items by dragging and dropping. Also you can multi select items and put them to the top of the queue or at the bottom. You can remove items from the queue.
+
+Tap the search icon in the sheet to filter the queue by title, author or URL. While a search is active the drag handles are hidden, since reordering a filtered list would be ambiguous.
 
 Items stay here and wait if you have disabled `Download over metered networks` and are not on an unmetered connection, or if you have set a [download schedule](/docs/guides/settings/downloads#scheduling) and it is outside the allowed period.
 

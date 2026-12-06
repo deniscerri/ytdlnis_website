@@ -15,6 +15,9 @@ These settings are the defaults for what is applied to the media. Each of them c
 ### Use SponsorBlock
 Remove unwanted portions from videos. Choose the categories in `SponsorBlock` and a custom server with `SponsorBlock API URL`. See [SponsorBlock](/docs/guides/sponsorblock).
 
+### DeArrow titles
+Replace clickbait YouTube titles with community-confirmed titles from [DeArrow](https://dearrow.ajay.app). The title shown in the app and the one written in the file both use it.
+
 ### Enable mtime
 Set the file's last modified time to the HTTP `Last-Modified` header of the website, instead of the time the download finished.
 
@@ -28,7 +31,10 @@ For audio / video downloads. Add extra commands along with the GUI configuration
 Slower process, but more accurate cuts.
 
 ### Embed metadata
-Parse and embed metadata (title, author and more) into the file.
+Parse and embed metadata (title, author and more) into the file. With it off, only the title and author are written. You can edit every tag of a single download from `Metadata` in the [Download Card](/docs/guides/download-card#metadata).
+
+### Save all artists in Album Artist
+Use all artists for the Album Artist tag instead of only the first one.
 
 ## Audio
 
@@ -40,6 +46,18 @@ Use the thumbnail as cover art.
 
 ### Crop thumbnail
 Crop the thumbnail into a square for audio downloads.
+
+### Embed lyrics
+Fetch lyrics and embed them in audio downloads.
+
+### Save .lrc file
+Save synced lyrics as a `.lrc` file next to audio downloads.
+
+### Preferred lyrics provider
+Where lyrics are searched first: `lrc.red` (default), `YouTube Music`, `KuGou`, `LRCLIB`, `Musixmatch` or `NetEase`. See [Lyrics](/docs/guides/download-card#lyrics).
+
+### Preferred lyrics level
+`Plain`, `Line by line` (default) or `Word by word` synced lyrics. If the provider doesn't have the level you picked, the closest one it has is used.
 
 ### Use playlist name as album metadata
 If album metadata is not present, use the playlist name instead.

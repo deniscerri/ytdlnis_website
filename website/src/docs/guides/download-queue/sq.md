@@ -17,7 +17,9 @@ Pauza dhe Anulimi në thelb i bëjnë të njëjtën gjë procesit të shkarkimit
 
 ## Në radhë
 
-Këtu do të jenë të gjithë artikujt që presin në radhë. Mund t'i rirendisësh duke i tërhequr dhe lëshuar. Mund të zgjedhësh edhe disa artikuj dhe t'i vendosësh në krye ose në fund të radhës. Mund të heqësh artikuj nga radha.
+Të gjithë artikujt që presin në radhë janë te paneli poshtë shkarkimeve aktive. Mund t'i rirendisësh duke i tërhequr dhe lëshuar. Mund të zgjedhësh edhe disa artikuj dhe t'i vendosësh në krye ose në fund të radhës. Mund të heqësh artikuj nga radha.
+
+Prek ikonën e kërkimit te paneli për ta filtruar radhën sipas titullit, autorit ose URL-së. Gjatë kërkimit dorezat e tërheqjes fshihen, sepse rirenditja e një liste të filtruar do të ishte e paqartë.
 
 Artikujt qëndrojnë këtu dhe presin nëse ke çaktivizuar `Download over metered networks` dhe nuk je në një lidhje të pamatur, ose nëse ke vendosur një [orar shkarkimi](/sq/docs/guides/settings/downloads#scheduling) dhe jemi jashtë periudhës së lejuar.
 
